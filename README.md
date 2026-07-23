@@ -1,2 +1,2 @@
-# Writeups-e-anota-es-dos-meus-estudos-de-ciberseguran-a
+# Writeups-e-anotaçoes-dos-meus-estudos-de-ciberseguran-a
 🔐 Estudos e writeups de cibersegurança | Rumo ao pentest
